@@ -1,0 +1,12 @@
+[project]
+name = "seo-audit-mcp"
+version = "1.0.0"
+description = "MCP server for fast SEO and GEO checks - audit pages, robots.txt, sitemaps and AI-crawler access from any AI agent"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0.0"]
+
+[project.urls]
+Homepage = "https://cloudcoder.dev/services/seo-optimization-services"
+Repository = "https://github.com/cyber-kani/seo-audit-mcp"
